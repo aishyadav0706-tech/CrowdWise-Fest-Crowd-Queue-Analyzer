@@ -1,0 +1,302 @@
+time,counter,source,arrivals,served,queue_len,servers,est_wait
+10:10,Registration Desk,sim,47,30,17,4,5.7
+10:10,Food Court,sim,5,5,0,5,0.0
+10:10,Gaming Arena,sim,7,5,2,6,3.3
+10:10,Main Stage Gate,sim,24,24,0,5,0.0
+10:10,Help Desk,sim,2,2,0,3,0.0
+10:20,Registration Desk,sim,33,29,21,4,7.0
+10:20,Food Court,sim,9,9,0,5,0.0
+10:20,Gaming Arena,sim,4,6,0,6,0.0
+10:20,Main Stage Gate,sim,13,13,0,5,0.0
+10:20,Help Desk,sim,5,5,0,3,0.0
+10:30,Registration Desk,sim,29,30,20,4,6.7
+10:30,Food Court,sim,11,11,0,5,0.0
+10:30,Gaming Arena,sim,0,0,0,6,0.0
+10:30,Main Stage Gate,sim,11,11,0,5,0.0
+10:30,Help Desk,sim,4,4,0,3,0.0
+10:40,Registration Desk,sim,25,30,15,4,5.0
+10:40,Food Court,sim,10,9,1,5,0.4
+10:40,Gaming Arena,sim,4,3,1,6,1.7
+10:40,Main Stage Gate,sim,9,9,0,5,0.0
+10:40,Help Desk,sim,5,5,0,3,0.0
+10:50,Registration Desk,sim,45,29,31,4,10.3
+10:50,Food Court,sim,12,13,0,5,0.0
+10:50,Gaming Arena,sim,1,2,0,6,0.0
+10:50,Main Stage Gate,sim,13,13,0,5,0.0
+10:50,Help Desk,sim,4,4,0,3,0.0
+11:00,Registration Desk,sim,31,30,32,4,10.7
+11:00,Food Court,sim,10,10,0,5,0.0
+11:00,Gaming Arena,sim,5,5,0,6,0.0
+11:00,Main Stage Gate,sim,14,14,0,5,0.0
+11:00,Help Desk,sim,3,3,0,3,0.0
+11:10,Registration Desk,sim,29,28,33,4,11.0
+11:10,Food Court,sim,11,11,0,5,0.0
+11:10,Gaming Arena,sim,1,1,0,6,0.0
+11:10,Main Stage Gate,sim,17,17,0,5,0.0
+11:10,Help Desk,sim,3,3,0,3,0.0
+11:20,Registration Desk,sim,31,30,34,4,11.3
+11:20,Food Court,sim,9,9,0,5,0.0
+11:20,Gaming Arena,sim,2,2,0,6,0.0
+11:20,Main Stage Gate,sim,18,18,0,5,0.0
+11:20,Help Desk,sim,8,8,0,3,0.0
+11:30,Registration Desk,sim,38,29,43,4,14.3
+11:30,Food Court,sim,3,3,0,5,0.0
+11:30,Gaming Arena,sim,2,2,0,6,0.0
+11:30,Main Stage Gate,sim,13,13,0,5,0.0
+11:30,Help Desk,sim,7,7,0,3,0.0
+11:40,Registration Desk,sim,28,29,42,4,14.0
+11:40,Food Court,sim,13,12,1,5,0.4
+11:40,Gaming Arena,sim,2,1,1,6,1.7
+11:40,Main Stage Gate,sim,21,21,0,5,0.0
+11:40,Help Desk,sim,7,7,0,3,0.0
+11:50,Registration Desk,sim,32,31,43,4,14.3
+11:50,Food Court,sim,2,3,0,5,0.0
+11:50,Gaming Arena,sim,4,5,0,6,0.0
+11:50,Main Stage Gate,sim,18,18,0,5,0.0
+11:50,Help Desk,sim,4,4,0,3,0.0
+12:00,Registration Desk,sim,30,30,43,4,14.3
+12:00,Food Court,sim,11,11,0,5,0.0
+12:00,Gaming Arena,sim,0,0,0,6,0.0
+12:00,Main Stage Gate,sim,20,20,0,5,0.0
+12:00,Help Desk,sim,7,7,0,3,0.0
+12:10,Registration Desk,sim,17,30,30,4,10.0
+12:10,Food Court,sim,36,26,10,5,4.0
+12:10,Gaming Arena,sim,1,1,0,6,0.0
+12:10,Main Stage Gate,sim,15,15,0,5,0.0
+12:10,Help Desk,sim,2,2,0,3,0.0
+12:20,Registration Desk,sim,17,31,16,4,5.3
+12:20,Food Court,sim,37,25,22,5,8.8
+12:20,Gaming Arena,sim,2,2,0,6,0.0
+12:20,Main Stage Gate,sim,15,15,0,5,0.0
+12:20,Help Desk,sim,6,6,0,3,0.0
+12:30,Registration Desk,sim,10,26,0,4,0.0
+12:30,Food Court,sim,25,25,22,5,8.8
+12:30,Gaming Arena,sim,5,5,0,6,0.0
+12:30,Main Stage Gate,sim,15,15,0,5,0.0
+12:30,Help Desk,sim,4,4,0,3,0.0
+12:40,Registration Desk,sim,13,13,0,4,0.0
+12:40,Food Court,sim,28,25,25,5,10.0
+12:40,Gaming Arena,sim,3,3,0,6,0.0
+12:40,Main Stage Gate,sim,21,21,0,5,0.0
+12:40,Help Desk,sim,3,3,0,3,0.0
+12:50,Registration Desk,sim,12,12,0,4,0.0
+12:50,Food Court,sim,27,24,28,5,11.2
+12:50,Gaming Arena,sim,5,5,0,6,0.0
+12:50,Main Stage Gate,sim,16,16,0,5,0.0
+12:50,Help Desk,sim,4,4,0,3,0.0
+13:00,Registration Desk,sim,14,14,0,4,0.0
+13:00,Food Court,sim,30,25,33,5,13.2
+13:00,Gaming Arena,sim,3,3,0,6,0.0
+13:00,Main Stage Gate,sim,13,13,0,5,0.0
+13:00,Help Desk,sim,6,6,0,3,0.0
+13:10,Registration Desk,sim,20,20,0,4,0.0
+13:10,Food Court,sim,31,24,40,5,16.0
+13:10,Gaming Arena,sim,1,1,0,6,0.0
+13:10,Main Stage Gate,sim,12,12,0,5,0.0
+13:10,Help Desk,sim,6,6,0,3,0.0
+13:20,Registration Desk,sim,14,14,0,4,0.0
+13:20,Food Court,sim,46,26,60,5,24.0
+13:20,Gaming Arena,sim,2,2,0,6,0.0
+13:20,Main Stage Gate,sim,12,12,0,5,0.0
+13:20,Help Desk,sim,3,3,0,3,0.0
+13:30,Registration Desk,sim,11,11,0,4,0.0
+13:30,Food Court,sim,34,25,69,5,27.6
+13:30,Gaming Arena,sim,2,2,0,6,0.0
+13:30,Main Stage Gate,sim,6,6,0,5,0.0
+13:30,Help Desk,sim,6,6,0,3,0.0
+13:40,Registration Desk,sim,12,12,0,4,0.0
+13:40,Food Court,sim,27,24,72,5,28.8
+13:40,Gaming Arena,sim,6,5,1,6,1.7
+13:40,Main Stage Gate,sim,18,18,0,5,0.0
+13:40,Help Desk,sim,6,6,0,3,0.0
+13:50,Registration Desk,sim,12,12,0,4,0.0
+13:50,Food Court,sim,33,25,80,5,32.0
+13:50,Gaming Arena,sim,2,3,0,6,0.0
+13:50,Main Stage Gate,sim,17,17,0,5,0.0
+13:50,Help Desk,sim,10,10,0,3,0.0
+14:00,Registration Desk,sim,13,13,0,4,0.0
+14:00,Food Court,sim,32,25,87,5,34.8
+14:00,Gaming Arena,sim,5,5,0,6,0.0
+14:00,Main Stage Gate,sim,25,25,0,5,0.0
+14:00,Help Desk,sim,6,6,0,3,0.0
+14:10,Registration Desk,sim,9,9,0,4,0.0
+14:10,Food Court,sim,10,26,71,5,28.4
+14:10,Gaming Arena,sim,2,2,0,6,0.0
+14:10,Main Stage Gate,sim,16,16,0,5,0.0
+14:10,Help Desk,sim,3,3,0,3,0.0
+14:20,Registration Desk,sim,6,6,0,4,0.0
+14:20,Food Court,sim,8,25,54,5,21.6
+14:20,Gaming Arena,sim,7,6,1,6,1.7
+14:20,Main Stage Gate,sim,13,13,0,5,0.0
+14:20,Help Desk,sim,3,3,0,3,0.0
+14:30,Registration Desk,sim,15,15,0,4,0.0
+14:30,Food Court,sim,7,24,37,5,14.8
+14:30,Gaming Arena,sim,5,6,0,6,0.0
+14:30,Main Stage Gate,sim,19,19,0,5,0.0
+14:30,Help Desk,sim,4,4,0,3,0.0
+14:40,Registration Desk,sim,8,8,0,4,0.0
+14:40,Food Court,sim,8,26,19,5,7.6
+14:40,Gaming Arena,sim,2,2,0,6,0.0
+14:40,Main Stage Gate,sim,15,15,0,5,0.0
+14:40,Help Desk,sim,9,9,0,3,0.0
+14:50,Registration Desk,sim,17,17,0,4,0.0
+14:50,Food Court,sim,6,24,1,5,0.4
+14:50,Gaming Arena,sim,3,3,0,6,0.0
+14:50,Main Stage Gate,sim,18,18,0,5,0.0
+14:50,Help Desk,sim,6,6,0,3,0.0
+15:00,Registration Desk,sim,16,16,0,4,0.0
+15:00,Food Court,sim,8,9,0,5,0.0
+15:00,Gaming Arena,sim,3,3,0,6,0.0
+15:00,Main Stage Gate,sim,19,19,0,5,0.0
+15:00,Help Desk,sim,3,3,0,3,0.0
+15:10,Registration Desk,sim,14,14,0,4,0.0
+15:10,Food Court,sim,14,14,0,5,0.0
+15:10,Gaming Arena,sim,7,5,2,6,3.3
+15:10,Main Stage Gate,sim,16,16,0,5,0.0
+15:10,Help Desk,sim,7,7,0,3,0.0
+15:20,Registration Desk,sim,18,18,0,4,0.0
+15:20,Food Court,sim,7,7,0,5,0.0
+15:20,Gaming Arena,sim,5,6,1,6,1.7
+15:20,Main Stage Gate,sim,20,20,0,5,0.0
+15:20,Help Desk,sim,2,2,0,3,0.0
+15:30,Registration Desk,sim,10,10,0,4,0.0
+15:30,Food Court,sim,8,8,0,5,0.0
+15:30,Gaming Arena,sim,9,6,4,6,6.7
+15:30,Main Stage Gate,sim,17,17,0,5,0.0
+15:30,Help Desk,sim,5,5,0,3,0.0
+15:40,Registration Desk,sim,18,18,0,4,0.0
+15:40,Food Court,sim,12,12,0,5,0.0
+15:40,Gaming Arena,sim,3,6,1,6,1.7
+15:40,Main Stage Gate,sim,14,14,0,5,0.0
+15:40,Help Desk,sim,4,4,0,3,0.0
+15:50,Registration Desk,sim,15,15,0,4,0.0
+15:50,Food Court,sim,7,7,0,5,0.0
+15:50,Gaming Arena,sim,7,6,2,6,3.3
+15:50,Main Stage Gate,sim,16,16,0,5,0.0
+15:50,Help Desk,sim,5,5,0,3,0.0
+16:00,Registration Desk,sim,11,11,0,4,0.0
+16:00,Food Court,sim,6,6,0,5,0.0
+16:00,Gaming Arena,sim,8,6,4,6,6.7
+16:00,Main Stage Gate,sim,21,21,0,5,0.0
+16:00,Help Desk,sim,9,9,0,3,0.0
+16:10,Registration Desk,sim,14,14,0,4,0.0
+16:10,Food Court,sim,6,6,0,5,0.0
+16:10,Gaming Arena,sim,9,6,7,6,11.7
+16:10,Main Stage Gate,sim,16,16,0,5,0.0
+16:10,Help Desk,sim,2,2,0,3,0.0
+16:20,Registration Desk,sim,11,11,0,4,0.0
+16:20,Food Court,sim,5,5,0,5,0.0
+16:20,Gaming Arena,sim,13,6,14,6,23.3
+16:20,Main Stage Gate,sim,14,14,0,5,0.0
+16:20,Help Desk,sim,4,4,0,3,0.0
+16:30,Registration Desk,sim,17,17,0,4,0.0
+16:30,Food Court,sim,17,17,0,5,0.0
+16:30,Gaming Arena,sim,8,6,16,6,26.7
+16:30,Main Stage Gate,sim,7,7,0,5,0.0
+16:30,Help Desk,sim,7,7,0,3,0.0
+16:40,Registration Desk,sim,17,17,0,4,0.0
+16:40,Food Court,sim,9,9,0,5,0.0
+16:40,Gaming Arena,sim,5,6,15,6,25.0
+16:40,Main Stage Gate,sim,16,16,0,5,0.0
+16:40,Help Desk,sim,4,4,0,3,0.0
+16:50,Registration Desk,sim,8,8,0,4,0.0
+16:50,Food Court,sim,11,11,0,5,0.0
+16:50,Gaming Arena,sim,4,6,13,6,21.7
+16:50,Main Stage Gate,sim,14,14,0,5,0.0
+16:50,Help Desk,sim,6,6,0,3,0.0
+17:00,Registration Desk,sim,18,18,0,4,0.0
+17:00,Food Court,sim,6,6,0,5,0.0
+17:00,Gaming Arena,sim,3,6,10,6,16.7
+17:00,Main Stage Gate,sim,12,12,0,5,0.0
+17:00,Help Desk,sim,5,5,0,3,0.0
+17:10,Registration Desk,sim,17,17,0,4,0.0
+17:10,Food Court,sim,25,23,2,5,0.8
+17:10,Gaming Arena,sim,5,6,9,6,15.0
+17:10,Main Stage Gate,sim,12,12,0,5,0.0
+17:10,Help Desk,sim,6,6,0,3,0.0
+17:20,Registration Desk,sim,20,20,0,4,0.0
+17:20,Food Court,sim,20,22,0,5,0.0
+17:20,Gaming Arena,sim,11,6,14,6,23.3
+17:20,Main Stage Gate,sim,11,11,0,5,0.0
+17:20,Help Desk,sim,7,7,0,3,0.0
+17:30,Registration Desk,sim,15,14,1,4,0.3
+17:30,Food Court,sim,18,18,0,5,0.0
+17:30,Gaming Arena,sim,5,6,13,6,21.7
+17:30,Main Stage Gate,sim,14,14,0,5,0.0
+17:30,Help Desk,sim,5,5,0,3,0.0
+17:40,Registration Desk,sim,13,14,0,4,0.0
+17:40,Food Court,sim,18,18,0,5,0.0
+17:40,Gaming Arena,sim,6,6,13,6,21.7
+17:40,Main Stage Gate,sim,9,9,0,5,0.0
+17:40,Help Desk,sim,6,6,0,3,0.0
+17:50,Registration Desk,sim,14,14,0,4,0.0
+17:50,Food Court,sim,26,24,2,5,0.8
+17:50,Gaming Arena,sim,6,6,13,6,21.7
+17:50,Main Stage Gate,sim,22,22,0,5,0.0
+17:50,Help Desk,sim,7,5,2,3,1.0
+18:00,Registration Desk,sim,17,17,0,4,0.0
+18:00,Food Court,sim,27,25,4,5,1.6
+18:00,Gaming Arena,sim,10,6,17,6,28.3
+18:00,Main Stage Gate,sim,12,12,0,5,0.0
+18:00,Help Desk,sim,4,6,0,3,0.0
+18:10,Registration Desk,sim,11,11,0,4,0.0
+18:10,Food Court,sim,19,23,0,5,0.0
+18:10,Gaming Arena,sim,3,6,14,6,23.3
+18:10,Main Stage Gate,sim,81,60,21,5,3.5
+18:10,Help Desk,sim,2,2,0,3,0.0
+18:20,Registration Desk,sim,12,12,0,4,0.0
+18:20,Food Court,sim,20,20,0,5,0.0
+18:20,Gaming Arena,sim,4,6,12,6,20.0
+18:20,Main Stage Gate,sim,56,59,18,5,3.0
+18:20,Help Desk,sim,3,3,0,3,0.0
+18:30,Registration Desk,sim,13,13,0,4,0.0
+18:30,Food Court,sim,17,17,0,5,0.0
+18:30,Gaming Arena,sim,2,6,8,6,13.3
+18:30,Main Stage Gate,sim,74,58,34,5,5.7
+18:30,Help Desk,sim,6,6,0,3,0.0
+18:40,Registration Desk,sim,15,15,0,4,0.0
+18:40,Food Court,sim,31,24,7,5,2.8
+18:40,Gaming Arena,sim,1,6,3,6,5.0
+18:40,Main Stage Gate,sim,59,60,33,5,5.5
+18:40,Help Desk,sim,6,6,0,3,0.0
+18:50,Registration Desk,sim,15,15,0,4,0.0
+18:50,Food Court,sim,20,25,2,5,0.8
+18:50,Gaming Arena,sim,5,6,2,6,3.3
+18:50,Main Stage Gate,sim,73,58,48,5,8.0
+18:50,Help Desk,sim,7,7,0,3,0.0
+19:00,Registration Desk,sim,15,15,0,4,0.0
+19:00,Food Court,sim,25,26,1,5,0.4
+19:00,Gaming Arena,sim,2,4,0,6,0.0
+19:00,Main Stage Gate,sim,59,63,44,5,7.3
+19:00,Help Desk,sim,7,7,0,3,0.0
+19:10,Registration Desk,sim,10,10,0,4,0.0
+19:10,Food Court,sim,7,8,0,5,0.0
+19:10,Gaming Arena,sim,3,3,0,6,0.0
+19:10,Main Stage Gate,sim,66,59,51,5,8.5
+19:10,Help Desk,sim,6,6,0,3,0.0
+19:20,Registration Desk,sim,10,10,0,4,0.0
+19:20,Food Court,sim,8,8,0,5,0.0
+19:20,Gaming Arena,sim,2,2,0,6,0.0
+19:20,Main Stage Gate,sim,62,61,52,5,8.7
+19:20,Help Desk,sim,5,5,0,3,0.0
+19:30,Registration Desk,sim,20,18,2,4,0.7
+19:30,Food Court,sim,13,13,0,5,0.0
+19:30,Gaming Arena,sim,2,2,0,6,0.0
+19:30,Main Stage Gate,sim,62,58,56,5,9.3
+19:30,Help Desk,sim,3,3,0,3,0.0
+19:40,Registration Desk,sim,11,13,0,4,0.0
+19:40,Food Court,sim,7,7,0,5,0.0
+19:40,Gaming Arena,sim,1,1,0,6,0.0
+19:40,Main Stage Gate,sim,75,64,67,5,11.2
+19:40,Help Desk,sim,6,6,0,3,0.0
+19:50,Registration Desk,sim,16,16,0,4,0.0
+19:50,Food Court,sim,12,12,0,5,0.0
+19:50,Gaming Arena,sim,4,4,0,6,0.0
+19:50,Main Stage Gate,sim,82,58,91,5,15.2
+19:50,Help Desk,sim,6,6,0,3,0.0
+20:00,Registration Desk,sim,11,11,0,4,0.0
+20:00,Food Court,sim,9,9,0,5,0.0
+20:00,Gaming Arena,sim,2,2,0,6,0.0
+20:00,Main Stage Gate,sim,72,62,101,5,16.8
+20:00,Help Desk,sim,5,5,0,3,0.0
+12:07,Help Desk,manual,7,0,9,3,4.3
