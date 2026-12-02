@@ -1,0 +1,24 @@
+CROWDWISE - FEST CROWD & QUEUE REPORT
+======================================================================
+
+Counter              Arrivals  Served  AvgWait  MaxWait  Limit  Breach%  Status
+Registration Desk        1060    1060      2.3     14.3     10      13%  CONGESTED
+Food Court                969     969      5.0     34.8     15      13%  CRITICAL
+Gaming Arena              246     246      5.9     28.3     20      17%  CONGESTED
+Main Stage Gate          1560    1459      1.7     16.8      8      10%  CRITICAL
+Help Desk                 313     306      0.1      4.3     10       0%  UNDERUSED
+
+PEAK HOURS
+----------------------------------------------------------------------
+Registration Desk   10:00, 11:00
+Food Court          12:00, 13:00, 17:00, 18:00
+Gaming Arena        15:00, 16:00, 17:00
+Main Stage Gate     18:00, 19:00
+Help Desk           none
+
+RECOMMENDATIONS
+----------------------------------------------------------------------
+[CRITICAL] Food Court: wait reached 34.8 min at 14:00 (limit 15, first exceeded at 13:10). Add 3 volunteer(s) during 12:00-13:00, 13:00-14:00, 17:00-18:00, 18:00-19:00. Move 1 from Help Desk. Still short by 2: recruit extra volunteers or open another counter.
+[CRITICAL] Main Stage Gate: wait reached 16.8 min at 20:00 (limit 8, first exceeded at 19:10). Add 2 volunteer(s) during 18:00-19:00, 19:00-20:00. Still short by 2: recruit extra volunteers or open another counter.
+[CONGESTED] Registration Desk: wait reached 14.3 min at 11:30 (limit 10, first exceeded at 10:50). Add 2 volunteer(s) during 10:00-11:00, 11:00-12:00. Still short by 2: recruit extra volunteers or open another counter.
+[CONGESTED] Gaming Arena: wait reached 28.3 min at 18:00 (limit 20, first exceeded at 16:20). Add 2 volunteer(s) during 15:00-16:00, 16:00-17:00, 17:00-18:00. Still short by 2: recruit extra volunteers or open another counter.
