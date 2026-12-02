@@ -1,0 +1,6 @@
+name,type,servers,rate,max_wait,base_arrivals
+Registration Desk,Registration,4,0.75,10,2.0
+Food Court,Food,5,0.5,15,1.5
+Gaming Arena,Gaming,6,0.1,20,0.38
+Main Stage Gate,Stage Gate,5,1.2,8,3.0
+Help Desk,Info,3,0.7,10,0.5
